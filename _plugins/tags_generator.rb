@@ -3,8 +3,29 @@ module Jekyll
     safe true
 
     def generate(site)
+      counts = site.tags.values.map(&:size)
+      min_count = counts.min || 1
+      max_count = counts.max || 1
+
+      site.config['tag_cloud'] = site.tags.map do |tag, posts|
+        weight =
+          if max_count == min_count
+            3
+          else
+            (((posts.size - min_count).to_f / (max_count - min_count)) * 4).round + 1
+          end
+
+        {
+          'name' => tag,
+          'slug' => Jekyll::Utils.slugify(tag.downcase),
+          'count' => posts.size,
+          'weight' => weight
+        }
+      end.sort_by { |entry| [-entry['count'], entry['name'].downcase] }
+
       site.tags.each_key do |tag|
-        site.pages << TagPage.new(site, site.source, File.join('tags', tag.downcase), tag, site.tags[tag])
+        tag_slug = Jekyll::Utils.slugify(tag.downcase)
+        site.pages << TagPage.new(site, site.source, File.join('tags', tag_slug), tag, site.tags[tag])
       end
     end
   end

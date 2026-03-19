@@ -1,0 +1,17 @@
+profile_image: /images/profile.png
+
+about:
+  title: "Hey, I'm Julian"
+  subtitle: "I'm an analyst with over 8 years of experience working in technology, across product, commercial, trust and safety, and transactions."
+  paragraphs:
+    - "My skills include end-to-end product lifecycle support, ETL development, exploratory data analysis, and visualization. I work mostly with SQL, Python, and Tableau."
+    - "If you want to connect over common interests, or have feedback or questions about the content of this site, please reach out."
+  cta_label: "Get in Touch"
+
+contact_page:
+  title: "Contact"
+  subtitle: "Let's talk"
+  paragraphs:
+    - "Do we have a mutual interest? Do you have feedback on any of the content on this site? I would be happy to hear from you."
+    - "Please reach out via email below, or via one of the social media platforms linked on the left."
+  cta_label: "Email Me"

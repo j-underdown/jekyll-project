@@ -1,13 +1,8 @@
 ---
 layout: default
-overtitle: Contact
-title: Julian Underdown
-description: Let's talk
+title: Contact
+description: Get in touch with Julian Underdown.
 featured_image: /images/social.jpg
 ---
 
-<div class="page-home">
-
-	{% include section__contact.html %}
-
-</div>
+{% include section__contact.html %}

@@ -1,24 +1,24 @@
 <section class="about">
   {% if include.divider == true %}
     <div class="wrap"><hr/></div>
-    {% endif %}
+  {% endif %}
   <div class="wrap grid">
 
     <div class="about__image">
-      <img src="{{ '/images/profile.png' | relative_url }}" alt="">
+      <img src="{{ site.data.profile.profile_image | relative_url }}" alt="Portrait of Julian Underdown">
 
       {% include component-socials.html %}
     </div>
 
     <div class="about__content">
-      <h2 class="title">Hey, I’m Julian 👋</h2>
-      <p class="subtitle subtitle--light">I’m an analyst with over 8 years of experience working in technology, across product, commercial, trust and safety and transactions.
-      </p>
+      <h2 class="title">{{ site.data.profile.about.title }}</h2>
+      <p class="subtitle subtitle--light">{{ site.data.profile.about.subtitle }}</p>
 
-      <p>My skills include end-to-end product lifecycle support, ETL development, exploratory data analysis and visualization. I work mostly with SQL, Python, and Tableau.</p>
-      <p>If you want to connect over common interests, or have feedback or questions about the content of this site, please reach out.</p>
+      {% for paragraph in site.data.profile.about.paragraphs %}
+      <p>{{ paragraph }}</p>
+      {% endfor %}
 
-      <a href="#" class="cta button--fill contact-trigger js-contact">Get in Touch</a>
+      <a href="#" class="cta button--fill contact-trigger js-contact">{{ site.data.profile.about.cta_label }}</a>
     </div>
   </div>
 </section>

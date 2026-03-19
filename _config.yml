@@ -3,6 +3,9 @@ site: Julian Underdown
 url: https://www.julianunderdown.com
 baseurl:
 
+exclude:
+  - README.md
+
 collections:
   pages:
     output: true
