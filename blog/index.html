@@ -1,8 +1,8 @@
 ---
 layout: default
-title: Blog
+title: Writing
 subtitle:
-description: Blog.
+description: Writing.
 featured_image: /images/social.jpg
 pagination:
   enabled: true
@@ -18,7 +18,7 @@ pagination:
               <div class="tags__list">
               {% for tag in site.tag_cloud %}
                   {% capture tag_url %}/tags/{{ tag.slug }}/{% endcapture %}
-                  <a href="{{ tag_url | relative_url }}" class="tag-pill cloud-tag-pill cloud-tag-pill--{{ tag.weight }}">{{ tag.name }} <span class="tag-count">({{ tag.count }})</span></a>
+                  <a href="{{ tag_url | relative_url }}" class="tag-pill cloud-tag-pill cloud-tag-pill--{{ tag.weight }}">{{ tag.name }} <span class="tag-count">{{ tag.count }}</span></a>
               {% endfor %}
               </div>
           </div>

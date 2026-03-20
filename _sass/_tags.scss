@@ -7,20 +7,29 @@
 // - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - Basics
 
 .tag-pill {
-  display: inline-block;
-  background-color: $accent-color;
-  color: white;
-  padding: 3px 9px; /* Increased padding by 50% */
-  border-radius: 15px; /* Increased border-radius by 50% */
-  font-size: 15px; /* Increased font-size by 50% */
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  background-color: rgba($accent-color, 0.08);
+  border: 1px solid rgba($accent-color, 0.22);
+  color: mix($text-dark-color, $accent-color, 82%);
+  padding: 0.42rem 0.8rem;
+  border-radius: 999px;
+  font-family: $title-font;
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
   line-height: 1;
-  margin: 2px -2px;
-  transition: background-color 0.3s ease;
+  margin: 0 0.4rem 0.4rem 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
   text-decoration: none;
+  white-space: nowrap;
 
   &:hover {
     color: white;
-    background-color: darken($color: $accent-color, $amount: 5);
+    background-color: $accent-color;
+    border-color: $accent-color;
+    transform: translateY(-1px);
   }
 
   &:active {
@@ -29,64 +38,57 @@
 }
 
 .cloud-tag-pill {
-  display: inline-block;
-  background-color: $accent-color;
-  color: white;
-  padding: 3px 9px; /* Increased padding by 50% */
-  border-radius: 15px; /* Increased border-radius by 50% */
-  font-size: 15px; /* Increased font-size by 50% */
-  line-height: 1;
-  margin: 2px 2px;
-  transition: background-color 0.3s ease;
-  text-decoration: none;
-
-  .tag-pill .tag-count {
-    margin-left: 0px; /* Add some space between the tag name and the number */
-  }
-
-  &:hover {
-    color: white;
-    background-color: darken($color: $accent-color, $amount: 5);
-  }
-
-  &:active {
-    transform: scale(0.98);
-  }
+  font-weight: 700;
 }
 
 .cloud-tag-pill--1 {
-  font-size: 14px;
+  font-size: 0.84rem;
 }
 
 .cloud-tag-pill--2 {
-  font-size: 15px;
+  font-size: 0.9rem;
 }
 
 .cloud-tag-pill--3 {
-  font-size: 17px;
-  padding: 4px 10px;
+  font-size: 0.98rem;
 }
 
 .cloud-tag-pill--4 {
-  font-size: 19px;
-  padding: 5px 12px;
+  font-size: 1.05rem;
 }
 
 .cloud-tag-pill--5 {
-  font-size: 21px;
-  padding: 6px 14px;
+  font-size: 1.12rem;
 }
 
 .tags__list {
-  padding-top: 25px;
   display: flex;
   flex-wrap: wrap;
-  margin-left: -28px; /* Adjust as needed */
-  padding-left: 0; /* Adjust as needed */
+  gap: 0.6rem;
+  padding-top: 25px;
 }
 
 .top-post-tag {
-  margin-bottom: 22px;
+  margin-bottom: 0;
+}
+
+.tag-count {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.5rem;
+  padding: 0.14rem 0.4rem;
+  border-radius: 999px;
+  background: rgba($text-dark-color, 0.08);
+  color: inherit;
+  font-size: 0.78em;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tag-pill:hover .tag-count,
+.tag-pill:focus .tag-count {
+  background: rgba(white, 0.18);
 }
 
 .post_page__tags {
@@ -95,8 +97,13 @@
 }
 
 @media screen and (max-width: 480px) {
+  .tag-pill {
+    font-size: 0.84rem;
+    padding: 0.38rem 0.7rem;
+  }
+
   .post_page__tags {
-    margin-bottom: 40px; /* adjust as needed for mobile */
-    margin-top: -10px; /* adjust as needed for mobile */
+    margin-bottom: 40px;
+    margin-top: -10px;
   }
 }

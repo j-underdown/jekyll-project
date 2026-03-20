@@ -14,7 +14,7 @@ menu_settings:
       url: '/'
     #- title: 'Projects'
     #  url: '/projects/'
-    - title: 'Blog'
+    - title: 'Writing'
       url: '/blog'
     - title: 'Contact'
       url: '/contact'
@@ -66,37 +66,37 @@ social_settings:
   linkedin_url: 'https://de.linkedin.com/in/junderdown'
 
 color_settings:
-  background_color: '#ffffff'
-  background_alt_color: '#f4f5f6'
-  text_dark_color: '#202224'
-  text_medium_color: '#6C7A89'
-  text_light_color: '#AEB3BB'
-  accent_color: '#87BCDE'
-  border_color: '#ECEDEF'
+  background_color: '#fbf8f2'
+  background_alt_color: '#f2ede4'
+  text_dark_color: '#1b2631'
+  text_medium_color: '#5f6c78'
+  text_light_color: '#97a1aa'
+  accent_color: '#5B8FB9'
+  border_color: '#ddd8cf'
   error_color: '#D64541'
 
 font_settings:
-  font_embed: '<link href="https://fonts.googleapis.com/css?family=Rubik:300,400,500,700|Ubuntu+Mono:400,700" rel="stylesheet">'
-  title_font: 'Rubik, sans-serif'
-  body_font: '"Ubuntu Mono", sans-serif'
+  font_embed: '<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap" rel="stylesheet">'
+  title_font: '"Manrope", sans-serif'
+  body_font: '"Source Serif 4", serif'
   regular_weight: 400
   bold_weight: 700
   site_title:
     small_size: 30
     medium_size: 40
     large_size: 45
-    weight: 700
+    weight: 800
     letter_spacing: -0.02
   menu:
-    small_size: 30
+    small_size: 28
     medium_size: 15
-    large_size: 17
-    weight: 600
-    letter_spacing: 0
+    large_size: 16
+    weight: 700
+    letter_spacing: 0.08
   h1:
     size: 64
     size_small: 42
-    weight: 700
+    weight: 800
     letter_spacing: -1.5
     letter_spacing_small: -1.2
     line_height: 72
@@ -104,7 +104,7 @@ font_settings:
   h2:
     size: 48
     size_small: 36
-    weight: 700
+    weight: 800
     letter_spacing: -1.6
     letter_spacing_small: -1.04
     line_height: 56
@@ -112,7 +112,7 @@ font_settings:
   h3:
     size: 40
     size_small: 30
-    weight: 700
+    weight: 800
     letter_spacing: -1.4
     letter_spacing_small: -0.54
     line_height: 48
@@ -120,7 +120,7 @@ font_settings:
   h4:
     size: 32
     size_small: 28
-    weight: 700
+    weight: 800
     letter_spacing: -1
     letter_spacing_small: -0.6
     line_height: 36
@@ -141,31 +141,31 @@ font_settings:
   subtitle:
     size: 22
     size_small: 20
-    weight_regular: 400
-    weight_heavy: 500
-    letter_spacing: 0.16
-    letter_spacing_small: 0.2
-    line_height: 32
-    line_height_small: 28
+    weight_regular: 500
+    weight_heavy: 700
+    letter_spacing: 0.05
+    letter_spacing_small: 0.05
+    line_height: 34
+    line_height_small: 30
   p:
-    size: 18
-    size_small: 17
+    size: 19
+    size_small: 18
     weight: 400
-    letter_spacing: 0.04
+    letter_spacing: 0
     letter_spacing_small: 0
-    line_height: 28
+    line_height: 31
   p_small:
     size: 16
     size_small: 15
     weight: 400
     letter_spacing: 0
-    line_height: 24
+    line_height: 26
   label:
     size: 14
     small_size: 12
-    weight: 500
-    letter_spacing: 0.8
-    small_letter_spacing: 0.5
+    weight: 700
+    letter_spacing: 1
+    small_letter_spacing: 0.7
     line_height: 16
   footnote:
     size: 13
@@ -180,8 +180,8 @@ font_settings:
     letter_spacing: -0.02
     line_height: 1.6
   buttons:
-    weight: 500
-    letter_spacing: 0.4
+    weight: 700
+    letter_spacing: 0.8
 
 advanced_settings:
   ajax_loading: true

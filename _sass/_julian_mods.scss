@@ -2,11 +2,22 @@
 
 // Other modifications to the template
 
+body {
+  text-rendering: optimizeLegibility;
+}
+
 h1.post__title {
   font-size: 64px;
-  font-weight: 700;
+  font-weight: 800;
   letter-spacing: -1.5px;
   line-height: 60px;
+}
+
+code,
+pre,
+kbd,
+samp {
+  font-family: SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
 }
 
 @media (max-width: 767px) {

@@ -43,7 +43,7 @@
     justify-content: center;
     width: 100vw;
     height: 100vh;
-    background-color: white;
+    background-color: $background-color;
     position: fixed;
     top: 10px;
     left: 0;
@@ -71,7 +71,7 @@
       width: initial;
       height: initial;
       position: relative;
-      background-color: none;
+      background-color: transparent;
       justify-self: end;
       opacity: 1;
       visibility: visible;
