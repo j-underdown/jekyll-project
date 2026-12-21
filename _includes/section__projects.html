@@ -1,0 +1,18 @@
+{% assign projects = site.projects | sort: 'order' %}
+{% if projects.size > 0 %}
+<section class="projects-section">
+  <div class="wrap">
+    <header class="projects-section__header">
+      <h2 class="h4">{{ include.title | default: 'Projects' }}</h2>
+      {% if include.show_all_link %}
+      <a href="{{ '/projects/' | relative_url }}" class="action button--text--accent --right">All projects</a>
+      {% endif %}
+    </header>
+    <div class="project-cards">
+      {% for project in projects limit: include.limit %}
+        {% include component__project-card.html %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

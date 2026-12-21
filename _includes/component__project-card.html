@@ -1,0 +1,10 @@
+<article class="project-card">
+  {% if project.status %}<span class="project-card__status">{{ project.status }}</span>{% endif %}
+  <h3 class="project-card__title"><a href="{{ project.url | relative_url }}">{{ project.title }}</a></h3>
+  <p class="project-card__summary p--small">{{ project.summary }}</p>
+  {% if project.stack %}
+  <ul class="project-card__stack" aria-label="Built with">
+    {% for item in project.stack %}<li>{{ item }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+</article>
