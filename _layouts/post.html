@@ -17,7 +17,7 @@ layout: default
 						</div>
 			</div>
 
-		<img src="{{ page.featured_image | relative_url }}" class="post__featured-image">
+		{% if page.featured_image %}<img src="{{ page.featured_image | relative_url }}" class="post__featured-image" alt="{{ page.featured_image_alt | default: '' | escape }}">{% endif %}
 
 	</header>
 

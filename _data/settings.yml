@@ -12,8 +12,8 @@ menu_settings:
   menu_items:
     - title: 'Home'
       url: '/'
-    #- title: 'Projects'
-    #  url: '/projects/'
+    - title: 'Projects'
+      url: '/projects/'
     - title: 'Writing'
       url: '/blog'
     - title: 'Contact'
@@ -184,7 +184,7 @@ font_settings:
     letter_spacing: 0.8
 
 advanced_settings:
-  ajax_loading: true
+  ajax_loading: false
   analytics_code: ""
   custom_styles: ""
   header_js: ""

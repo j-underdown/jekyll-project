@@ -2,10 +2,10 @@ profile_image: /images/profile.webp
 
 about:
   title: "Hey, I'm Julian"
-  subtitle: "I'm an analyst with over 8 years of experience working in technology, across product, commercial, trust and safety, and transactions."
+  subtitle: "I'm an analyst who builds things: data tools, AI workflows and the occasional side project."
   paragraphs:
-    - "My skills include end-to-end product lifecycle support, ETL development, exploratory data analysis, and visualization. I work mostly with SQL, Python, and Tableau."
-    - "If you want to connect over common interests, or have feedback or questions about the content of this site, please reach out."
+    - "I've spent over 8 years in technology, working across product, commercial, trust and safety, and transactions. Lately most of my building happens where data meets AI: semantic layers, knowledge bases, and evaluation loops that help AI tools answer data questions reliably."
+    - "This site is where I share what I'm building and what I learn along the way, finished or not. If something here overlaps with what you're working on, I'd love to hear from you."
   cta_label: "Get in Touch"
 
 contact_page:

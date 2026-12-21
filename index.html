@@ -2,22 +2,24 @@
 layout: default
 overtitle:
 title: Julian Underdown
-description: Personal site of Julian Underdown, with writing on analytics, collaboration, product, and technology.
+description: Julian Underdown is an analyst who builds data tools and AI workflows. Projects and writing on analytics, semantic layers and AI tooling.
 featured_image: /images/social.jpg
 ---
 
 <div class="page-home">
 
 	{% if site.data.settings.hero_settings.background_image %}
-	<img src="{{ site.data.settings.hero_settings.background_image | relative_url }}" class="hero__background" draggable="false">
+	<img src="{{ site.data.settings.hero_settings.background_image | relative_url }}" class="hero__background" alt="" draggable="false">
 	{% endif %}
 
 	{% include section__about.html %}
 
+	{% include section__projects.html title="Projects" limit=3 show_all_link=true %}
+
 	<section class="recent-posts">
 		<div class="wrap grid">
 			<header class="recent-posts__header">
-				<h4>Recent writing</h4>
+				<h2 class="h4">Recent writing</h2>
 				<a href="{{ '/blog' | relative_url }}" class="action button--text--accent --right">All Writing</a>
 			</header>
 
