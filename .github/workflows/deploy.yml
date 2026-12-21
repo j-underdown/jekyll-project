@@ -1,0 +1,57 @@
+# Builds the Jekyll site and publishes it to j-underdown/j-underdown.github.io.
+#
+# - Push to main            -> build and publish
+# - Pull request            -> build only (checks the site still builds)
+# - "Run workflow" button   -> build and publish
+#
+# One-time setup: add a deploy key (see DEPLOYMENT.md). The workflow needs
+# a repository secret named ACTIONS_DEPLOY_KEY holding the private key.
+
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+# Never run two deploys at once; a newer push waits for the current one.
+concurrency:
+  group: deploy-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-deploy:
+    runs-on: ubuntu-latest
+    env:
+      JEKYLL_ENV: production
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Set up Ruby
+        uses: ruby/setup-ruby@v1
+        with:
+          # Jekyll 4.2.0 crashes on Ruby 3.3+, so stay on 3.2 until Jekyll is upgraded.
+          ruby-version: '3.2'
+          bundler-cache: true
+
+      - name: Build site
+        run: bundle exec jekyll build --trace
+
+      - name: Publish to j-underdown.github.io
+        if: github.event_name != 'pull_request'
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          deploy_key: ${{ secrets.ACTIONS_DEPLOY_KEY }}
+          external_repository: j-underdown/j-underdown.github.io
+          publish_branch: main
+          publish_dir: ./_site
+          # Adds .nojekyll so GitHub Pages serves the built files as-is.
+          enable_jekyll: false
+          user_name: 'github-actions[bot]'
+          user_email: 'github-actions[bot]@users.noreply.github.com'
+          full_commit_message: 'Deploy ${{ github.sha }} from jekyll-project'
